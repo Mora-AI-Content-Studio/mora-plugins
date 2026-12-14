@@ -11,18 +11,33 @@ lists them, so you add one marketplace and install whichever you need.
 
 ## Install
 
-In Claude Code:
+In Claude Code, add the marketplace once:
 
 ```
 /plugin marketplace add Mora-AI-Content-Studio/mora-plugins
-/plugin install open-ad-audit@mora-ai
 ```
 
-Swap `open-ad-audit` for `mora-paid-ads` or `mora`. From a terminal, use `claude plugin marketplace add` and
-`claude plugin install` with the same arguments.
+Then install the plugins you want, one line each:
 
-In the Claude app (web or Desktop): **Add** > **Add marketplace**, paste `Mora-AI-Content-Studio/mora-plugins`, then
-install a plugin from the list. It works in Cowork and Claude Code.
+```
+/plugin install open-ad-audit@mora-ai
+/plugin install mora-paid-ads@mora-ai
+/plugin install mora@mora-ai
+```
+
+From a terminal, use `claude plugin marketplace add` and `claude plugin install` with the same arguments.
+
+In the Claude app (web or Desktop): **Customize** > **Plugins** > **Add** > **Add marketplace**, paste
+`Mora-AI-Content-Studio/mora-plugins`, then add the plugins you want from the list. They work in Cowork and Claude Code.
+
+## What it costs
+
+All three plugins are free and MIT licensed.
+
+- `open-ad-audit` needs nothing else. It reads public pages and the library pages you save.
+- `mora-paid-ads` and `mora` connect to a Mora account. Signing up is free, with no card. `mora-paid-ads` also needs a
+  Meta, Google or LinkedIn ad account connected in Mora. Paid Mora plans add workspaces and credits for making ads;
+  see [pricing](https://www.mora-marketer.com/pricing). Connecting Claude uses no credits.
 
 ## Updates
 
