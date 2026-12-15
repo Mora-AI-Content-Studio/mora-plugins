@@ -1,25 +1,38 @@
 {
   "name": "mora-ai",
   "description": "Claude plugins from Mora AI (mora-marketer.com): ads, paid reporting and a free ad audit.",
-  "owner": { "name": "Mora AI", "url": "https://www.mora-marketer.com" },
+  "owner": {
+    "name": "Mora AI",
+    "url": "https://www.mora-marketer.com"
+  },
   "plugins": [
     {
       "name": "mora",
-      "source": { "source": "github", "repo": "Mora-AI-Content-Studio/mora-claude-plugin" },
-      "description": "Plan Meta, Google and LinkedIn ads from your Mora brand, ad library and campaign results, then save editable drafts to review in Mora. Needs a Mora account.",
+      "source": {
+        "source": "github",
+        "repo": "Mora-AI-Content-Studio/mora-claude-plugin",
+        "ref": "main"
+      },
+      "description": "Your Mora brand, the ad library, your posts and your Meta, Google and LinkedIn results in Claude. Drafts ads and posts, and schedules Instagram and LinkedIn posts you approve in Mora. Needs a Mora account; the free plan works.",
       "homepage": "https://www.mora-marketer.com/developers/mcp",
       "license": "MIT"
     },
     {
       "name": "mora-paid-ads",
-      "source": { "source": "github", "repo": "Mora-AI-Content-Studio/mora-paid-ads-claude-plugin" },
-      "description": "Ask how your Meta, Google and LinkedIn ads did against the period before, per channel and per currency. Needs a Mora account with an ad account connected.",
+      "source": {
+        "source": "github",
+        "repo": "Mora-AI-Content-Studio/mora-paid-ads-claude-plugin"
+      },
+      "description": "Only the paid reports: how your Meta, Google and LinkedIn ads did against the period before, per channel and per currency. Every tool reads. The mora plugin already includes these, so install one or the other. Needs a Mora account with an ad account connected.",
       "homepage": "https://github.com/Mora-AI-Content-Studio/mora-paid-ads-claude-plugin",
       "license": "MIT"
     },
     {
       "name": "open-ad-audit",
-      "source": { "source": "github", "repo": "Mora-AI-Content-Studio/open-ad-audit" },
+      "source": {
+        "source": "github",
+        "repo": "Mora-AI-Content-Studio/open-ad-audit"
+      },
       "description": "A free audit of any brand's ads from the Meta Ad Library: what runs longest, the gaps against competitors, a ranked fix list and three briefs. No API key or account.",
       "homepage": "https://github.com/Mora-AI-Content-Studio/open-ad-audit",
       "license": "MIT"
