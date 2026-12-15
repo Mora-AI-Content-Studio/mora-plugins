@@ -21,7 +21,8 @@
       "name": "mora-paid-ads",
       "source": {
         "source": "github",
-        "repo": "Mora-AI-Content-Studio/mora-paid-ads-claude-plugin"
+        "repo": "Mora-AI-Content-Studio/mora-paid-ads-claude-plugin",
+        "ref": "marketplace"
       },
       "description": "Only the paid reports: how your Meta, Google and LinkedIn ads did against the period before, per channel and per currency. Every tool reads. The mora plugin already includes these, so install one or the other. Needs a Mora account with an ad account connected.",
       "homepage": "https://github.com/Mora-AI-Content-Studio/mora-paid-ads-claude-plugin",
