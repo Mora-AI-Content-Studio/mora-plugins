@@ -5,9 +5,12 @@ lists them, so you add one marketplace and install whichever you need.
 
 | Plugin | What it does | Needs |
 | --- | --- | --- |
+| [`mora`](https://github.com/Mora-AI-Content-Studio/mora-claude-plugin) | Your Mora brand, the ad library, your posts and your Meta, Google and LinkedIn results in Claude. Drafts ads and posts, and schedules Instagram and LinkedIn posts you approve in Mora | A Mora account (the free plan works), with your social profiles and ad accounts connected in Mora |
+| [`mora-paid-ads`](https://github.com/Mora-AI-Content-Studio/mora-paid-ads-claude-plugin) | Only the paid reports: how your Meta, Google and LinkedIn ads did against the period before, per channel and per currency. Every tool reads | A Mora account with an ad account connected |
 | [`open-ad-audit`](https://github.com/Mora-AI-Content-Studio/open-ad-audit) | A free audit of any brand's ads from the Meta Ad Library: what has run longest, the gaps against competitors, a ranked fix list and three briefs | Nothing: no account, no API key |
-| [`mora-paid-ads`](https://github.com/Mora-AI-Content-Studio/mora-paid-ads-claude-plugin) | How your Meta, Google and LinkedIn ads did against the period before, per channel and per currency. Every tool reads | A Mora account with an ad account connected |
-| [`mora`](https://github.com/Mora-AI-Content-Studio/mora-claude-plugin) | Your Mora brand, the ad library and your results in Claude, with drafts you approve in Mora | A Mora account (the free plan works) |
+
+`mora` already includes everything `mora-paid-ads` reads, so install one or the other, not both: each signs in to Mora
+separately. Running posts and paid ads? Install `mora`.
 
 ## Install
 
@@ -17,12 +20,12 @@ In Claude Code, add the marketplace once:
 /plugin marketplace add Mora-AI-Content-Studio/mora-plugins
 ```
 
-Then install the plugins you want, one line each:
+Then install the plugins you want, one line each (`mora` or `mora-paid-ads`, not both):
 
 ```
-/plugin install open-ad-audit@mora-ai
-/plugin install mora-paid-ads@mora-ai
 /plugin install mora@mora-ai
+/plugin install mora-paid-ads@mora-ai
+/plugin install open-ad-audit@mora-ai
 ```
 
 From a terminal, use `claude plugin marketplace add` and `claude plugin install` with the same arguments.
