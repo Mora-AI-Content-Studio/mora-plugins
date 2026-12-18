@@ -38,7 +38,7 @@ Open **Customize** > **Plugins** > **Add** > **Add marketplace**, paste `mora-ma
 plugins you want, then select **Connect** under **Connectors**. Mora is also in
 [Claude's plugin directory](https://claude.ai/customize/plugins/id/a747d7f7-be72-4606-94ca-3ffc6e9e8ffe%40anthropic-plugin-directory?via=directory),
 which updates after Claude reviews each version. For the connection without the skills, Mora is also in Claude's
-connector directory: **Customize** > **Connectors** > **Browse**, search for **Mora AI - Ads and Posts**. Keep one copy
+connector directory as [Mora AI - Ads and Posts](https://claude.ai/directory/mora-ai-ads-and-posts). Keep one copy
 of Mora, not two.
 
 ### Codex
