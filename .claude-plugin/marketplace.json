@@ -13,7 +13,7 @@
         "repo": "mora-marketer/mora-claude-plugin",
         "ref": "main"
       },
-      "description": "Your Mora brand, the ad library, your posts and your Meta, Google and LinkedIn results in Claude. Drafts ads and posts, and schedules Instagram and LinkedIn posts you approve in Mora. Needs a Mora account; the free plan works.",
+      "description": "Your Mora brand, the ad library, your posts and your Meta, Google and LinkedIn results in Claude. Drafts ads and posts, and schedules Instagram, Facebook Page and LinkedIn picture posts you approve in Mora. Needs a Mora account; the free plan works.",
       "homepage": "https://www.mora-marketer.com/developers/mcp",
       "license": "MIT"
     },
